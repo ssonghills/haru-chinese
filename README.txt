@@ -1,3 +1,1 @@
-V2.0-beta.1
-GitHub Pages: upload index.html, manifest.json, sw.js and both icons to repository root. Settings > Pages > Deploy from a branch > main / (root). Open HTTPS URL. Android Chrome: install app/add to home screen; iOS Safari: share > add to home screen.
-13 existing dialogues; saved example lookup only; fixed roleplay; no AI API. Browser storage is local.
+Beta 2: develop-beta2 브랜치에 파일을 업로드하세요. main 병합 전 별도 테스트 필요. 기존 saved/done 유지. 자유 번역 미지원.
